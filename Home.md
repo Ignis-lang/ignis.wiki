@@ -1,1 +1,2 @@
-Welcome to the ignis-lang wiki!
+- [Introduccion en Espanol](./Home.es.md)
+- [Getting Started in English](./Home.en.md)
