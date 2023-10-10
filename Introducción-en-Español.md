@@ -6,7 +6,7 @@ Ignis es un lenguaje de programación de propósito general, con tipado estátic
 
 ## Objetivos del Lenguaje
 
-El principal objetivo es que sea un lenguaje parecido a TypeScript, sin los aspectos negativos de este, que pueda transpilarse a JavaScript y evitar los problemas que ello conlleva. También se busca que posea características de Rust, como la inmutabilidad de las variables, el tipado estático, y el ownership y borrowing de variables y funciones.
+El principal objetivo es que sea un lenguaje parecido a TypeScript, sin los aspectos negativos de este, que son el transpilalado a JavaScript y evitar los problemas que ello conlleva. También se busca que posea características de Rust, como la inmutabilidad de las variables, el tipado estático, y el ownership y borrowing de variables y funciones.
 
 También tendrá un Garbage Collector pequeño para la gestión de memoria de clases y estructuras de datos, pero con reglas de ownership de variables como en Rust. La intención de establecer esto como un punto medio entre las dos ideas es evitar la penalización de un GC enorme y no tener los problemas de lifetime que existen en Rust con las estructuras, es decir, aprovechar lo mejor de ambos mundos.
 
