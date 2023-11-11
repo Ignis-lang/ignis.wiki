@@ -58,7 +58,7 @@ Like the library that comes included with Rust.
 
 ##### CLI Library
 
-To make my life easier when creating scripts and commands. Like Rust's clip but integrated into the standard library.
+To make my life easier when creating scripts and commands. Like Rust's clap but integrated into the standard library.
 
 ##### IO
 
