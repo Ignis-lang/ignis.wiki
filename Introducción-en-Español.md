@@ -58,7 +58,7 @@ Similar a la librería que viene incluida con Rust.
 
 ##### Librería CLI
 
-Para facilitarme la vida al hacer scripts y comandos. Al estilo de clip de Rust pero integrado en la librería estándar.
+Para facilitarme la vida al hacer scripts y comandos. Al estilo de clap de Rust pero integrado en la librería estándar.
 
 ##### IO
 
