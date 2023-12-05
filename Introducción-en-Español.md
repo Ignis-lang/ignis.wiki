@@ -1,5 +1,6 @@
 # Introducción
 
+> [!Note]
 > Este panorama puede cambiar, ya que el lenguaje está en desarrollo y evolución; apenas se encuentra en sus primeras etapas y por ahora, es simplemente un lenguaje de juguete.
 
 Ignis es un lenguaje de programación de propósito general, con tipado estático y fuerte, además de inmutabilidad por defecto en variables. Los lenguajes que inspiraron a Ignis son TypeScript y Rust. Este cuenta con un Garbage Collector para la gestión de memoria de las clases y reglas de ownership y borrowing similares a las de Rust. El objetivo de Ignis no es ser utilizado por todo el mundo, sino ser un lenguaje que me permita aprender cómo se crea y funciona un lenguaje de programación. Y, si de paso puedo usarlo para crear scripts que reemplacen código escrito en Bash u otros lenguajes, especialmente Lua y Python (odio Lua), sería ideal.
